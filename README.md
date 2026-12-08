@@ -1,6 +1,8 @@
 # 💻 Programming
 Лекции и практические примеры по Программированию для 1 курса СибГУТИ        
 
+<img src="https://raw.githubusercontent.com/dwcminh/ascii-art/main/SNOW-GLOBE/preview.gif" width="400">       
+
 ## 📖 Лекции
 
 [0_hello_world. Вводная лекция. Компиляция. Переменные и константы](0_hello_world/README.md)                 
@@ -56,7 +58,5 @@
 +-----------------------------------------------------------------------------------+              
 ```
 
-<img src="new_year.gif" width="260">
 
-*С наступающим Новым годом! 🎄*
 
